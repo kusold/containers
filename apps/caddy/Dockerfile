@@ -16,7 +16,7 @@ FROM caddy:2.11.9-builder@sha256:debf8261e1329521375b2b780e854f0fd0f34d47d866df1
 # datasource: the branch in this hint (currentValue) plus the commit in the
 # ARG (currentDigest), bumping the ARG whenever main moves.
 # renovate: datasource=git-refs depName=tailscale/caddy-tailscale packageName=https://github.com/tailscale/caddy-tailscale branch=main
-ARG CADDY_TAILSCALE_COMMIT=de41b249af4fd2083612c3b2303197e92787d1c5
+ARG CADDY_TAILSCALE_COMMIT=6aee672bb1744f7cf0900449241e36d03613a5ce
 
 RUN xcaddy build \
     --with github.com/tailscale/caddy-tailscale@${CADDY_TAILSCALE_COMMIT}
