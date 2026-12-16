@@ -9,7 +9,7 @@
 # by the release workflow's tag derivation — bump the MINOR when a tool
 # version moves (rclone/python), the PATCH for base-image bumps or
 # rebuilds. Consumers pin tag + digest and let renovate follow.
-FROM ghcr.io/kusold/alpine-base-runtime:3@sha256:45c3a5e4ce98a55f1a1ce93c760158bee1713f5cd037b655f60b75ea1bdedd68
+FROM ghcr.io/kusold/alpine-base-runtime:3@sha256:86e9cbcd68ce8c46ba44c291efcec5ae442582ca70c8266cefd9b34ca464dec3
 
 # The image's own semver — NOT a dependency pin; no renovate comment on
 # purpose. The release workflow greps this line for the published tags.
