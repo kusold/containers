@@ -9,7 +9,7 @@
 # value — so base and tags always move together with nothing to sync by
 # hand.
 # renovate: datasource=docker packageName=alpine versioning=docker
-ARG ALPINE_BASE_VERSION=3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+ARG ALPINE_BASE_VERSION=3.25@sha256:5cae533270ab7301a6d13ec3c452b0c9e5b5072dd042cd66a03b3d870b7ee0f1
 FROM alpine:${ALPINE_BASE_VERSION}
 
 # checkov:skip=CKV_DOCKER_3:base image - child images create their own non-root users
