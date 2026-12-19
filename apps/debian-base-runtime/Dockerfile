@@ -7,7 +7,7 @@
 # digest updates automerge while the parent's :13 tag floats, and the
 # release workflow derives the published tag (:13) from this same value.
 # renovate: datasource=docker packageName=ghcr.io/kusold/debian-base versioning=docker
-ARG DEBIAN_BASE_RUNTIME_VERSION=13@sha256:1cce70c2fd1379f77c67b516e89f098534fc4d7b3f09bd1d67551e2bdc4ff51f
+ARG DEBIAN_BASE_RUNTIME_VERSION=13@sha256:04f7e47e0a92bbced67c98a47f277b1d6b37b636b0b4ad18ec9566dba7a060c9
 FROM ghcr.io/kusold/debian-base:${DEBIAN_BASE_RUNTIME_VERSION}
 
 # checkov:skip=CKV_DOCKER_3:base image - child images create their own non-root users
