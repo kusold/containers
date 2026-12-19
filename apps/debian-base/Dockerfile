@@ -9,7 +9,7 @@
 # from this same value, so base and tags always move in the same PR with
 # nothing to sync by hand.
 # renovate: datasource=docker packageName=debian versioning=docker
-ARG DEBIAN_BASE_VERSION=13@sha256:3cda3ca472ce45507a5109c6a3907093e24d9ae67d55954c9a07a45665dafba2
+ARG DEBIAN_BASE_VERSION=13@sha256:a6a49c76a9f57125e5351d1fabd20e68b6ee5a0d4a2346dc95e793f240f081c9
 FROM debian:${DEBIAN_BASE_VERSION}
 
 # checkov:skip=CKV_DOCKER_3:base image - child images create their own non-root users
