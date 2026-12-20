@@ -5,7 +5,7 @@
 # dependency — digest updates automerge as the tier's :13 floats, and the
 # release workflow derives the published tag (:13) from this same line, so
 # published tags follow base majors automatically.
-FROM ghcr.io/kusold/debian-base-runtime:13@sha256:ed52b4821f5ea2c3b98aa919e7f8f5166a546ef9fe6bfec6943aee12b923b6d4
+FROM ghcr.io/kusold/debian-base-runtime:13@sha256:4c40cac830db4becf0a824b1ec26bb76df63dce407bf4d9af688a6fb4040f4a8
 
 # checkov:skip=CKV_DOCKER_2:healthcheck is not required
 
