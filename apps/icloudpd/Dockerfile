@@ -1,5 +1,5 @@
 # renovate: datasource=docker packageName=icloudpd/icloudpd versioning=docker
-ARG ICLOUDPD_VERSION=1.36.2@sha256:7288636a51ab0c02478f694881df234b9edda5267c0ba1aaa13b55a169ebed7e
+ARG ICLOUDPD_VERSION=1.37.0@sha256:919dd19f91e24e04176223aa3732bff933ee3ef7156c51ccd210b454796cb591
 
 FROM icloudpd/icloudpd:${ICLOUDPD_VERSION}
 # Upgrade pre-installed packages (openssl/libcrypto ship with known CVEs in
