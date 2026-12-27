@@ -6,7 +6,7 @@
 # digest updates automerge while the parent's :3 tag floats, and the
 # release workflow derives the published tag (:3) from this same value.
 # renovate: datasource=docker packageName=ghcr.io/kusold/alpine-base versioning=docker
-ARG ALPINE_BASE_RUNTIME_VERSION=3@sha256:cf8f9884539555dc864a3c0777049e33f27cbfff333fcca834cbe29dd678c01f
+ARG ALPINE_BASE_RUNTIME_VERSION=3@sha256:69cbec6a75bfe2eed36e0f6d9f182ac769cf8f9bd91af6b4aede1ab71e974295
 FROM ghcr.io/kusold/alpine-base:${ALPINE_BASE_RUNTIME_VERSION}
 
 # checkov:skip=CKV_DOCKER_3:base image - child images create their own non-root users
