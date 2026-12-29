@@ -1,5 +1,5 @@
 # renovate: datasource=docker packageName=ghcr.io/jmbannon/ytdl-sub versioning=docker
-ARG YTDL_SUB_VERSION=2026.12.10@sha256:61ddb90290477a0999bf74918c08394148d73173d280e8320387d11f604deecd
+ARG YTDL_SUB_VERSION=2026.12.29@sha256:6c5011299e36327817a54c8c5540fd9598585d0e93801fe5263fb214bca5f1a8
 
 # checkov:skip=CKV_DOCKER_2:don't need a healthcheck for a cli tool
 FROM ghcr.io/jmbannon/ytdl-sub:${YTDL_SUB_VERSION}
